@@ -42,7 +42,7 @@ public class Sesion {
 
     public void actualizarUsuario(HttpSession sesion, Usuario usuario) {
         if (sesion != null) {
-            sesion.setAttribute(CLAVE_USUARIO, usuario);
+            sesion.setAttribute(CLAVE_USUARIO, UsuarioSesion.de(usuario));
         }
     }
 
